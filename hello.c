@@ -1,2 +1,6 @@
 #include <stdio.h>
-int main() { printf("Hello, Git!\\n"); return 0; }
+int main(){
+   printf("hello,git!\\n");
+   printf("feature branch says hi!\\n");
+   return 0;
+}
